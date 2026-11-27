@@ -81,12 +81,18 @@
   und ist der Tagespush eingeschaltet, speichern wir bei Supabase
   (Rechenzentrum EU) eine technische Geräte-Kennung für Mitteilungen
   (Push-Token) und die Plattform (Android oder iOS), ohne Bezug zu deinem
-  Konto oder deinem Leseverhalten. Für den Versand übermitteln wir diese
-  Kennung und den Text der Mitteilung an den Dienst Expo (650 Industries,
-  Inc., USA), der sie über Google (Firebase Cloud Messaging) bzw. Apple
-  (Push Notification Service) an dein Gerät zustellt. Alle Nutzer erhalten
-  dieselbe Mitteilung; sie ist nicht personalisiert. Schaltest du den
-  Tagespush in den Einstellungen aus, löschen wir die Kennung.</p>
+  Konto oder deinem Leseverhalten. Ab Version 1.6.15 speichern wir dazu dein
+  Land und die Regionen, die du in Foxia gewählt hast (zum Beispiel «CH,
+  Aargau»), damit der Tagespush zu dir passt: Er nennt die wichtigsten Themen
+  deines Landes und, wenn vorhanden, eine Meldung aus deiner Region. Deine
+  Interessen, dein Standort und dein Leseverhalten gehören nicht dazu. Für
+  den Versand übermitteln wir die Kennung und den Text der Mitteilung an den
+  Dienst Expo (650 Industries, Inc., USA), der sie über Google (Firebase
+  Cloud Messaging) bzw. Apple (Push Notification Service) an dein Gerät
+  zustellt. Schaltest du den Tagespush in den Einstellungen aus, löschen wir
+  die Kennung samt Land und Regionen. In Versionen vor 1.6.15 blieb die
+  Kennung wegen eines Fehlers nach dem Ausschalten gespeichert; mit dem
+  Update wird sie beim nächsten Start der App gelöscht.</p>
   <p><strong>Meldungen:</strong> Meldest du einen Beitrag (unangemessen / Fake News), speichern wir Artikel-URL, Titel, Quelle und Meldegrund zur Qualitätssicherung. Bist du angemeldet, wird deine Konto-ID zur Missbrauchsvermeidung mitgespeichert.</p>
 
   <p><strong>Absturzberichte:</strong> Stürzt die App ab, übermitteln wir einen
