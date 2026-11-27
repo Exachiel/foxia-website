@@ -63,7 +63,30 @@
     <li>Bei „Weiter mit Google" erhalten wir von Google nur deine E-Mail-Adresse.</li>
     <li>Alter und Geschlecht sind freiwillige Angaben und dienen nur der Verbesserung deiner Empfehlungen.</li>
   </ul>
-  <p><strong>Standort (optional):</strong> Nur wenn du „Meinen Standort verwenden" antippst, wird deine Position einmalig lokal ausgewertet, um die nächstgelegene Region zu bestimmen. Die Position wird nicht gespeichert und nicht übertragen.</p>
+  <p><strong>Standort (optional):</strong> Nur wenn du „Meinen Standort verwenden" antippst, wird deine Position einmalig lokal ausgewertet, um die nächstgelegene Region zu bestimmen. Die Position wird nicht gespeichert und nicht übertragen. Auf Android verlangt Foxia ab Version 1.6.13 nur noch den ungefähren Standort.</p>
+
+  <p><strong>Anmeldung bei deinem Verlag (optional, ab Version 1.6.13):</strong>
+  Hast du ein Digital-Abo, kannst du dich in Foxia auf der Seite deines Verlags
+  anmelden und Bezahl-Artikel direkt in der App lesen. Die Anmeldung findet in
+  einem Browser-Fenster auf der Original-Seite des Verlags statt. Foxia liest
+  dabei nichts mit und speichert weder Benutzername noch Passwort. Wie in jedem
+  Browser legt der Verlag seine Anmeldung (Cookies) auf deinem Gerät ab; sie
+  verlässt das Gerät nur in Richtung des Verlags. Foxia merkt sich auf dem
+  Gerät lediglich, bei welchem Verlag du angemeldet bist und ob ein
+  Bezahl-Artikel danach lesbar war. Diese Angabe wird nicht an uns übertragen
+  und nicht mit deinem Foxia-Konto synchronisiert. Für die Anmeldung selbst
+  gelten die Datenschutzbestimmungen des jeweiligen Verlags.</p>
+
+  <p><strong>Push-Mitteilungen (optional):</strong> Erlaubst du Mitteilungen
+  und ist der Tagespush eingeschaltet, speichern wir bei Supabase
+  (Rechenzentrum EU) eine technische Geräte-Kennung für Mitteilungen
+  (Push-Token) und die Plattform (Android oder iOS), ohne Bezug zu deinem
+  Konto oder deinem Leseverhalten. Für den Versand übermitteln wir diese
+  Kennung und den Text der Mitteilung an den Dienst Expo (650 Industries,
+  Inc., USA), der sie über Google (Firebase Cloud Messaging) bzw. Apple
+  (Push Notification Service) an dein Gerät zustellt. Alle Nutzer erhalten
+  dieselbe Mitteilung; sie ist nicht personalisiert. Schaltest du den
+  Tagespush in den Einstellungen aus, löschen wir die Kennung.</p>
   <p><strong>Meldungen:</strong> Meldest du einen Beitrag (unangemessen / Fake News), speichern wir Artikel-URL, Titel, Quelle und Meldegrund zur Qualitätssicherung. Bist du angemeldet, wird deine Konto-ID zur Missbrauchsvermeidung mitgespeichert.</p>
 
   <p><strong>Absturzberichte:</strong> Stürzt die App ab, übermitteln wir einen
@@ -109,8 +132,11 @@
   <p>Supabase (Auftragsverarbeiter, Rechenzentrum EU/eu-central) für Konto- und
   Sync-Daten; Sentry (Auftragsverarbeiter, EU-Rechenzentrum) für technische
   Absturzberichte; Google (bei Nutzung von „Weiter mit Google", Übermittlung
-  gemäss Googles eigener Datenschutzerklärung). Eine Übermittlung in
-  Drittstaaten ausserhalb der EU/Schweiz findet nicht statt.</p>
+  gemäss Googles eigener Datenschutzerklärung); Expo (650 Industries, Inc.,
+  USA) für den Versand von Push-Mitteilungen, zugestellt über Google bzw.
+  Apple (siehe oben „Push-Mitteilungen"). Abgesehen von diesem Versand von
+  Push-Mitteilungen findet keine Übermittlung in Drittstaaten ausserhalb der
+  EU/Schweiz statt.</p>
 
   <h2>Deine Rechte (DSGVO / Schweizer DSG)</h2>
   <p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der
